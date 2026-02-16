@@ -71,5 +71,13 @@ function printResults(results: CalculationResult) {
   }
 }
 
-const results = calculateInvestment();
+const investmentData: InvestmentData = {
+  //
+  initialAmount: 10000,
+  annualContribution: 500,
+  expectedReturn: 0.08,
+  duration: 10,
+};
+
+const results = calculateInvestment(investmentData);
 printResults(results);
